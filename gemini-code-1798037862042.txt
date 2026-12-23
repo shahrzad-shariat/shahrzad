@@ -1,0 +1,15 @@
+<username>.github.io/
+├── index.html               # Home: CEng MIET positioning, PhD summary, Jointly spotlight, links
+├── cv.html                  # Full CV & publications (or embed/link assets/CV.pdf)
+├── jointly.html             # Jointly patient-support venture (@jointly.care) & books
+├── 404.html                 # Friendly fallback page for GitHub Pages
+├── .nojekyll                # Prevents Jekyll processing (recommended for plain HTML/CSS/JS)
+├── css/
+│   └── styles.css           # Shared typography, layout, responsive grid, print/CV rules
+├── js/
+│   └── main.js              # Mobile nav toggle, active link state, copy-email helper
+├── assets/
+│   ├── Shahrzad_Shariatpanahi_CV.pdf
+│   ├── portrait.jpg         # Optional headshot
+│   └── jointly-mark.svg     # Optional Jointly graphic
+└── README.md                # Repo notes (not rendered as the live site)
